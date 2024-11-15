@@ -26,4 +26,6 @@ Mail servers that support MTA-STS will send messages to your domain only over co
 
 [Installation](https://github.com/remkohat/dynamic_mta-sts.txt/wiki/3.-Installation)
 
-[Example](https://github.com/remkohat/dynamic_mta-sts.txt/wiki/4.-Example)
+[4. Important note!](https://github.com/remkohat/dynamic_mta-sts.txt/wiki/4.-Important-note!)
+
+[Example](https://github.com/remkohat/dynamic_mta-sts.txt/wiki/5.-Example)
